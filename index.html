@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delícias da Web — Pesquisa de Receitas</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Delícias da Web</h1>
+      <p class="subtitle">Encontre receitas deliciosas de forma rápida e prática</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-section" aria-labelledby="search-title">
+      <h2 id="search-title">Pesquisar Receitas</h2>
+      <form id="form-busca" class="search-form" novalidate>
+        <label for="campo-busca" class="visually-hidden">Pesquisar por prato ou ingrediente</label>
+        <input id="campo-busca" name="q" type="search" placeholder="ex.: bolo de cenoura" required />
+        <button type="submit" aria-label="Buscar receitas">Buscar</button>
+      </form>
+    </section>
+
+    <section class="favorites-section" aria-labelledby="fav-title">
+      <h3 id="fav-title">Últimas buscas</h3>
+      <div id="fav-list" class="fav-list">
+        <p class="muted">Digite algo acima para buscar receitas.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Feito por wysley...</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
